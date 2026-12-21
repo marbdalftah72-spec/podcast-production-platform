@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "podcast-production-platform"
+version = "0.1.0"
+description = "Standard-library-only podcast production platform: catalogue, guests, workflow, transcripts, audio analysis, scheduling, feeds, analytics, sponsorship, search and reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar (AI Engineer)" }]
+keywords = ["podcast", "rss", "audio", "transcript", "analytics", "publishing"]
+dependencies = []
+
+[project.scripts]
+podcast-platform = "podcast_platform.cli:main"
+
+[tool.setuptools]
+packages = ["podcast_platform"]
